@@ -3,3 +3,4 @@ summaries/
 .idea/
 .vscode/
 *.log
+configs/
